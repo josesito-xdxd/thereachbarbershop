@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The ReachBarbershop</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // Public Key de EmailJS configurada
+            emailjs.init("LYfNuqEoNmHyjVjyw");
+        })();
+    </script>
+</head>
+<body>
+    <div id="toast-container" class="toast-container"></div>
+    
+    <div id="app">
+        <header id="main-header" style="display: none;">
+            <h1 onclick="navigate('hero')">THE REACH<span>BARBERSHOP</span></h1>
+            <nav class="main-nav">
+                <button onclick="navigate('hero')">Inicio</button>
+                <button onclick="navigate('store')">Tienda</button>
+                <button onclick="navigate('profile')" id="nav-profile-btn">Perfil</button>
+            </nav>
+        </header>
+
+        <div id="custom-modal" class="modal-overlay" style="display:none;">
+            <div class="modal-content" id="custom-modal-content"></div>
+        </div>
+        
+        <main id="main-content" class="animate-fade-in"></main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
